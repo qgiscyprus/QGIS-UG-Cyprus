@@ -81,29 +81,6 @@ An interactive map of COVID-19 rapid test locations across Cyprus, built with QG
 {{< rich-box-start >}}
 {{< rich-content-start themeClass="coloring-1" >}}
 
-##### QGIS for Digital Twins of Critical Infrastructure
-
-At the QGIS User Conference 2025 in Norrköping, Sweden, QGIS Cyprus members presented two talks developed with the KIOS Research and Innovation Centre of Excellence at the University of Cyprus:
-
-- [QGIS as an Enabling Technology in Digital Twins for Critical Infrastructures](https://talks.osgeo.org/qgis-uc2025/talk/7J3BVM/)
-- [GNOSIS: The Backbone GIS-Based Ecosystem of the Cyprus Transport Networks Digital Twin](https://talks.osgeo.org/qgis-uc2025/talk/KZDT7E/)
-
-{{< content-image src="/img/qgis-uc2025-digital-twins-talk.jpg" alt="Marios Kyriakou presenting 'QGIS as an Enabling Technology in Digital Twins for Critical Infrastructures' at QGIS User Conference 2025, Norrköping" >}}
-
-{{< content-image src="/img/qgis-uc2025-gnosis-talk.jpg" alt="Andreas Georgiou presenting 'GNOSIS: The Backbone GIS-Based Ecosystem of the Cyprus Transport Networks Digital Twin' at QGIS User Conference 2025, Norrköping" >}}
-
-{{< content-image src="/img/qgis-uc2025-cyprus-team-norrkoping.jpg" alt="QGIS Cyprus members at the QGIS User Conference 2025 in Norrköping, Sweden" >}}
-
-{{< rich-content-end >}}
-{{< rich-box-end >}}
-{{< column-end >}}
-{{< columns-end >}}
-
-{{< columns-start >}}
-{{< column-start class="is-flex-direction-column is-full">}}
-{{< rich-box-start >}}
-{{< rich-content-start themeClass="coloring-1" >}}
-
 ##### ImportPhotos — an Open-Source QGIS Plugin from Cyprus
 
 Developed by the KIOS Research and Innovation Centre of Excellence, ImportPhotos is an open-source QGIS plugin that has passed 500,000 downloads, with an active list of community contributors.
