@@ -68,7 +68,22 @@
             {{ end }}
             "
         />
-        <meta property="og:image" content="{{ if .Params.og_image }}{{ absURL .Params.og_image }} {{ else }}{{ absURL "/img/QGIScover.png"}}{{ end }}"/>
+        {{/* Social preview image: og_image > thumbnail > first <img> in content > site cover */}}
+        {{ $ogImage := "" }}
+        {{ with .Params.og_image }}{{ $ogImage = . }}{{ end }}
+        {{ if not $ogImage }}{{ with .Params.thumbnail }}{{ $ogImage = . }}{{ end }}{{ end }}
+        {{ if and (not $ogImage) (not .IsNode) }}
+            {{ with findRESubmatch `<img[^>]+src="([^"]+)"` .Content 1 }}
+                {{ $ogImage = index (index . 0) 1 | htmlUnescape }}
+            {{ end }}
+        {{ end }}
+        {{ if not $ogImage }}{{ $ogImage = "img/QGIScover.png" }}{{ end }}
+        {{ if not (strings.HasPrefix $ogImage "http") }}{{ $ogImage = absURL (strings.TrimPrefix "/" $ogImage) }}{{ end }}
+        <meta property="og:image" content="{{ $ogImage }}" />
+        <meta property="og:url" content="{{ .Permalink }}" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="{{ .Title }} &middot; {{ .Site.Title }}" />
+        <meta name="twitter:image" content="{{ $ogImage }}" />
 
         {{/* must have the leading slash in css path or gh pages deploy will break */}}
         {{/* We render bulma to css for sass compilation but via a template so that we can include
